@@ -15,6 +15,10 @@ My engineering focus is embedded systems and industrial IoT, particularly how mi
 
 ## Selected work
 
+### [STM32 4-Bit Character LCD](https://github.com/Hamed7797/stm32-4bit-character-lcd)
+
+A C driver for an HD44780-compatible 16×2 display on STM32F103C8T6. Includes a Proteus-tested STM32CubeIDE demo, GPIO wiring and build steps.
+
 ### [Telegram ESP32 Control](https://github.com/Hamed7797/telegram-esp32-control)
 
 A Python project that connects Telegram commands to ESP32 device control through MQTT.
