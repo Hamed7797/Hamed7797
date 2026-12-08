@@ -28,6 +28,12 @@ I'm open to engineering roles and technical collaborations in embedded systems a
 
 ## Selected work
 
+### [STM32F103 EEPROM Emulation](https://github.com/Hamed7797/stm32-eeprom-emulation)
+
+An Embedded C demonstration of saving a counter to internal Flash on STM32F103C8T6. The Proteus recording shows the last saved value returning on reset using a reserved Flash page and a 16×2 LCD.
+
+**Focus:** STM32 HAL, Flash memory layout, explicit writes and simulation.
+
 ### [STM32 4-Bit Character LCD](https://github.com/Hamed7797/stm32-4bit-character-lcd)
 
 A C driver for an HD44780-compatible 16×2 display on STM32F103C8T6. Includes a Proteus-tested STM32CubeIDE demo, GPIO pin mapping and build steps.
