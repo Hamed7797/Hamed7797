@@ -1,29 +1,44 @@
 # Hamed Rahimi
 
-**Embedded Systems & Industrial IoT Engineer**
+**Embedded Systems & Industrial Electronics Engineer**
 
-My engineering focus is embedded systems and industrial IoT, particularly how microcontroller-based devices connect to software for monitoring and control. I'm open to engineering roles and technical collaborations.
+I develop microcontroller-based embedded solutions for industrial control, monitoring and connected devices. My technical focus spans firmware development, industrial electronics, real-time systems, embedded HMI and IoT integration.
 
-## Technical focus
+I'm open to engineering roles and technical collaborations in embedded systems and industrial automation.
 
-![ESP32](https://img.shields.io/badge/ESP32-1F2937?style=flat-square&logo=espressif&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-1F2937?style=flat-square&logo=mqtt&logoColor=white)
+## Technical expertise
 
-- **Embedded connectivity** — ESP32 and MQTT for connected-device control.
-- **Software integration** — Python and Telegram for a remote command interface.
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![C](https://img.shields.io/badge/Embedded_C-1F2937?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-16803C?style=flat-square)
+![TouchGFX](https://img.shields.io/badge/TouchGFX-03234B?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+
+| Engineering area | Technologies and focus |
+| --- | --- |
+| Embedded firmware | STM32, ESP32, Embedded C/C++, FreeRTOS |
+| Industrial electronics | Control and monitoring systems, microcontroller-based equipment, communication interfaces |
+| Embedded HMI | TouchGFX, TFT graphical displays, HD44780 character LCD integration |
+| Industrial IoT | ESP32 connectivity, MQTT, remote device monitoring and control |
+| Software integration | Python, messaging-based remote command interfaces |
+| Development and validation | STM32CubeIDE, IAR Embedded Workbench, Proteus simulation, Git and GitHub |
 
 ## Selected work
 
 ### [STM32 4-Bit Character LCD](https://github.com/Hamed7797/stm32-4bit-character-lcd)
 
-A C driver for an HD44780-compatible 16×2 display on STM32F103C8T6. Includes a Proteus-tested STM32CubeIDE demo, GPIO wiring and build steps.
+A C driver for an HD44780-compatible 16×2 display on STM32F103C8T6. Includes a Proteus-tested STM32CubeIDE demo, GPIO pin mapping and build steps.
+
+**Focus:** Embedded C, STM32 HAL, GPIO, peripheral interfacing and simulation.
 
 ### [Telegram ESP32 Control](https://github.com/Hamed7797/telegram-esp32-control)
 
-A Python project that connects Telegram commands to ESP32 device control through MQTT.
+A Python project integrating Telegram commands with ESP32 device control through MQTT.
 
-<!-- Add future public case studies here. For each one, document the problem, your contribution, the design and validation, and a public repository or demo. -->
+**Focus:** Python, MQTT, IoT connectivity and remote command interfaces.
 
 ## Connect
 
